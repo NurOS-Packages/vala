@@ -1,0 +1,26 @@
+{
+    "name": "vala",
+    "version": "0.56.18",
+    "type": "binary",
+    "architecture": "x86_64",
+    "description": "Vala compiler - a programming language using modern high level abstractions without imposing additional runtime requirements",
+    "maintainer": "AnmiTaliDev <anmitali198@gmail.com>",
+    "license": "LGPL-2.1",
+    "tags": [
+        "compiler",
+        "programming-language",
+        "vala",
+        "gnome",
+        "gobject"
+    ],
+    "homepage": "https://vala.dev/",
+    "dependencies": [
+        "glib2"
+    ],
+    "conflicts": [],
+    "provides": [
+        "valac"
+    ],
+    "replaces": [],
+    "conf": []
+}
